@@ -1,5 +1,6 @@
 # **Proposal: Open-source monitoring and risk-scoring stack for the Canton ecosystem**
 
+
 ## **Autor:** Denys Ivanov, Denys Matii, Andriy Kashcheyev
 
 ## **Abstract**
